@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+body {
+    font-family: 'Courier New', Courier, monospace;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    background: linear-gradient(135deg, blue, pink);
+}
+
+.container {
+    background-color: rgb(236, 227, 236);
+    border-radius: 1rem;
+    padding: 50px;
+    color: #000;
+    border: 1px solid black;
+    width: 100%;
+    max-width: 800px;
+    box-shadow: 10px 10px 10px 0px rgb(39, 36, 36);
+
+}
+
+h1 {
+    text-align: center;
+    color: #1f1e1e;
+    position: relative;
+    margin-bottom: 15px;
+    padding-bottom: 10ox;
+}
+
+h1::after {
+    content: "";
+    position: absolute;
+    bottom: 0%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 50%;
+    height: 3px;
+    background-color: rgb(48, 94, 194);
+    border-radius: 2px;
+}
+
+#generate-btn {
+    padding: 10px;
+    border-radius: 50px;
+    margin: 15px 1px;
+    background: linear-gradient(35deg, blue, pink);
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+
+}
+
+#generate-btn:hover {
+    transform: translateY(-3px);
+    background: linear-gradient(235deg, blue, pink);
+
+}
+
+#generate-btn:active {
+    transform: translateY(0px);
+    background: linear-gradient(35deg, blue, pink);
+
+}
+
+.palette-container {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 3fr));
+}
+
+.color-box {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgb(53, 51, 51);
+    transition: transform 0.2s;
+}
+
+.color-box:hover {
+    transform: translateY(-5px);
+
+}
+
+.color {
+    height: 120px;
+    cursor: pointer;
+}
+
+
+.color-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hex-value {
+    font-weight: 500;
+    letter-spacing: 0.5px;
+}
+
+.copy-btn {
+    cursor: pointer;
+    color: #696666;
+    transition: color 0.2;
+}
+
+.copy-btn:hover {
+    color: rgb(97, 113, 156);
+}
+
+
+@media(max-width:768px) {
+    .palette-container {
+        grid-template-columns: repeat(auto-fit, minmax(100px, 2fr));
+    }
+}
+
